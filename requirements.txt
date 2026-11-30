@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+opencv-python-headless
+face-recognition
+Pillow
+qrcode[pil]
+openpyxl
